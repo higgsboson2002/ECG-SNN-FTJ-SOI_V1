@@ -1,0 +1,42 @@
+seed: 42
+dataset:
+  source: synthetic
+  num_trials: 48
+  num_channels: 22
+  num_time_samples: 500
+  sampling_rate_hz: 250.0
+  num_classes: 4
+preprocessing:
+  bandpass_low_hz: 4.0
+  bandpass_high_hz: 40.0
+  notch_hz: null
+  selected_channels: null
+  crop_start_sec: 0.0
+  crop_end_sec: null
+  normalize: true
+  downsample_to_hz: 100.0
+encoding:
+  method: delta
+  rate_max_probability: 0.25
+  delta_threshold: 0.35
+network:
+  num_classes: 4
+  output_neurons_per_class: 2
+  use_wta: true
+lif:
+  resting_potential: 0.0
+  reset_potential: 0.0
+  spike_threshold: 1.0
+  refractory_time: 3
+  tau_m: 20.0
+  dt: 1.0
+stdp:
+  A_up: 0.8
+  A_down: -0.3
+  tau_up: 5.0
+  tau_down: 5.0
+  eta: 0.01
+  min_weight: 0.001
+  max_weight: 1.0
+  past_window: 40
+

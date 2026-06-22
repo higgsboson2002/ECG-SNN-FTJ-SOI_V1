@@ -1,0 +1,8 @@
+# Version 1 placeholder only. No measured SOI MOSFET parameters are included.
+soi_lif:
+  firing_threshold: null
+  reset_potential: null
+  leak_time_constant: null
+  refractory_period: null
+  input_current_to_frequency_curve: null
+
