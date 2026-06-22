@@ -1,0 +1,7 @@
+# Version 1 placeholder only. No measured FTJ parameters are included.
+ftj_stdp:
+  measured_lookup_table: null
+  conductance_quantization: null
+  g_min: null
+  g_max: null
+
